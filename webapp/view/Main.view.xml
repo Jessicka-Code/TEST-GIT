@@ -1,6 +1,6 @@
 <mvc:View controllerName="git.controller.Main"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
-    <Page id="page" title="{i18n>title}">
-    </Page>
+    xmlns:f="sap.f">
+    <f:DynamicPage  id="page" title="{i18n>title}">
+    </f:DynamicPage>
 </mvc:View>
