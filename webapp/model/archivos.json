@@ -1,0 +1,26 @@
+{ 
+    "archivos": [{
+      "ID": 1,
+      "FullName": "Juan Pérez",
+      "Location": "Ciudad de México, México",
+      "Email": "juan.perez@example.com",
+      "PhoneNumber": "+52 55 1234 5678"
+    },
+    {
+      "ID": 2,
+      "FullName": "Laura García",
+      "Location": "Bogotá, Colombia",
+      "Email": "laura.garcia@example.com",
+      "PhoneNumber": "+57 1 765 4321"
+    },
+    {
+      "ID": 3,
+      "FullName": "Carlos Rodríguez",
+      "Location": "Madrid, España",
+      "Email": "carlos.rodriguez@example.es",
+      "PhoneNumber": "+34 91 123 4567"
+    }
+]
+
+}
+  
