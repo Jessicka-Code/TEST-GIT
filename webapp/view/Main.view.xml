@@ -2,6 +2,12 @@
     <Page id="page" title="{i18n>users}">
         <content>
             <Table id="_IDGenTable" items="{archivos>/archivos}">
+              <headerToolbar>
+               <Toolbar id="_IDGenToolbar">
+                  <SearchField id="searchField" width="auto" search=".onFilterID" />
+               </Toolbar>
+              </headerToolbar>
+
                 <columns>
                     <Column id="_IDGenColumn">
                         <Text id="_IDGenText" text="ID" />
