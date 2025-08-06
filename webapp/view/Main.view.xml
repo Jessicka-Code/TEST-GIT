@@ -4,7 +4,7 @@
             <Table id="_IDGenTable" items="{archivos>/archivos}">
               <headerToolbar>
                <Toolbar id="_IDGenToolbar">
-                  <SearchField id="searchField" width="auto" search=".onFilterSearchID" />
+                  <Input id="SubmitEvent" value="{archivos>FullName}" width="30%"  submit="onFilterSubmit" />
                </Toolbar>
               </headerToolbar>
 
