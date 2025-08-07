@@ -1,42 +1,41 @@
-<mvc:View controllerName="git.controller.Main" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m">
+<mvc:View controllerName="git.controller.Main" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns:table="sap.ui.table" 
+          xmlns="sap.m">
     <Page id="page" title="{i18n>users}">
         <content>
-            <Table id="_IDGenTable" items="{archivos>/archivos}">
-              <headerToolbar>
-               <Toolbar id="_IDGenToolbar">
-                  <Input id="SubmitEvent" value="{archivos>FullName}" width="30%"  submit="onFilterSubmit" />
-               </Toolbar>
-              </headerToolbar>
-
-                <columns>
-                    <Column id="_IDGenColumn">
+            <table:Table id="_IDGenTable" rows="{archivos>/archivos}">
+                <table:columns>
+                    <table:Column id="_IDGenColumn">
                         <Text id="_IDGenText" text="ID" />
-                    </Column>
-                    <Column id="_IDGenColumn2">
+                        <table:template>
+                            <Text id="_IDGenText10" text="{archivos>ID}" />
+                        </table:template>                
+                    </table:Column>
+                    <table:Column id="_IDGenColumn2" filterProperty="true" showFilterMenuEntry="true">
                         <Text id="_IDGenText1" text="FullName" />
-                    </Column>
-                    <Column id="_IDGenColumn3">
+                        <table:template>
+                            <Text id="_IDGenText11" text="{archivos>FullName}" />
+                        </table:template>       
+                    </table:Column>
+                    <table:Column id="_IDGenColumn3">
                         <Text id="_IDGenText2" text="Location" />
-                    </Column>
-                    <Column id="_IDGenColumn4">
+                        <table:template>
+                            <Text id="_IDGenText12" text="{archivos>Location}" />
+                        </table:template>    
+                    </table:Column>
+                    <table:Column id="_IDGenColumn4">
                         <Text id="_IDGenText3" text="Email" />
-                    </Column>
-                    <Column id="_IDGenColumn5">
+                        <table:template>
+                            <Text id="_IDGenText13" text="{archivos>Email}" />
+                        </table:template>  
+                    </table:Column>
+                    <table:Column id="_IDGenColumn5">
                         <Text id="_IDGenText4" text="PhoneNumber" />
-                    </Column>
-                </columns>
-                <items>
-                    <ColumnListItem id="_IDGenColumnListItem" >
-                        <cells>
-                            <Text id="_IDGenText5" text="{archivos>ID}" />
-                            <Text id="_IDGenText6" text="{archivos>FullName}" />
-                            <Text id="_IDGenText7" text="{archivos>Location}" />
-                            <Text id="_IDGenText8" text="{archivos>Email}" />
-                            <Text id="_IDGenText9" text="{archivos>PhoneNumber}" />
-                        </cells>
-                    </ColumnListItem>
-                </items>
-            </Table>
+                        <table:template>
+                            <Text id="_IDGenText14" text="{archivos>PhoneNumber}" />
+                        </table:template>  
+                    </table:Column>
+                </table:columns>
+            </table:Table>
         </content>
     </Page>
 </mvc:View>
